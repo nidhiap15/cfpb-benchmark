@@ -1,0 +1,22 @@
+bank,company_response_to_consumer,complaint_count,pct_of_bank_total
+Bank of America,Closed with explanation,15022,65.3
+Bank of America,Closed with monetary relief,4850,21.1
+Bank of America,In progress,2093,9.1
+Bank of America,Closed with non-monetary relief,1043,4.5
+Bank of America,Untimely response,13,0.1
+Chase,Closed with explanation,22062,85.4
+Chase,Closed with non-monetary relief,1826,7.1
+Chase,Closed with monetary relief,1741,6.7
+Chase,In progress,205,0.8
+Citibank,Closed with explanation,12048,53.3
+Citibank,Closed with non-monetary relief,6082,26.9
+Citibank,Closed with monetary relief,4231,18.7
+Citibank,In progress,253,1.1
+PNC,Closed with explanation,2891,77.6
+PNC,In progress,589,15.8
+PNC,Closed with monetary relief,228,6.1
+PNC,Closed with non-monetary relief,17,0.5
+Wells Fargo,Closed with explanation,17026,75.8
+Wells Fargo,Closed with non-monetary relief,3020,13.5
+Wells Fargo,Closed with monetary relief,1779,7.9
+Wells Fargo,In progress,624,2.8

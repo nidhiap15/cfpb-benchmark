@@ -1,0 +1,279 @@
+bank,state,complaint_count,pct_of_bank_total
+Bank of America,CA,4558,20.1
+Bank of America,FL,3023,13.33
+Bank of America,TX,2318,10.22
+Bank of America,NY,1751,7.72
+Bank of America,GA,1087,4.79
+Bank of America,NJ,928,4.09
+Bank of America,IL,743,3.28
+Bank of America,MA,640,2.82
+Bank of America,NC,607,2.68
+Bank of America,MD,581,2.56
+Bank of America,WA,579,2.55
+Bank of America,AZ,533,2.35
+Bank of America,PA,527,2.32
+Bank of America,VA,483,2.13
+Bank of America,MI,452,1.99
+Bank of America,SC,382,1.68
+Bank of America,NV,332,1.46
+Bank of America,TN,293,1.29
+Bank of America,CT,288,1.27
+Bank of America,OH,246,1.08
+Bank of America,OR,218,0.96
+Bank of America,CO,185,0.82
+Bank of America,MO,175,0.77
+Bank of America,RI,118,0.52
+Bank of America,IN,115,0.51
+Bank of America,DC,108,0.48
+Bank of America,MN,104,0.46
+Bank of America,OK,104,0.46
+Bank of America,AR,101,0.45
+Bank of America,UT,89,0.39
+Bank of America,AL,83,0.37
+Bank of America,WI,81,0.36
+Bank of America,LA,77,0.34
+Bank of America,DE,72,0.32
+Bank of America,NM,70,0.31
+Bank of America,KS,69,0.3
+Bank of America,NH,69,0.3
+Bank of America,MS,61,0.27
+Bank of America,KY,59,0.26
+Bank of America,HI,58,0.26
+Bank of America,ID,44,0.19
+Bank of America,AK,38,0.17
+Bank of America,IA,36,0.16
+Bank of America,ME,36,0.16
+Bank of America,PR,29,0.13
+Bank of America,NE,27,0.12
+Bank of America,MT,23,0.1
+Bank of America,WY,16,0.07
+Bank of America,WV,15,0.07
+Bank of America,SD,12,0.05
+Bank of America,VT,10,0.04
+Bank of America,ND,5,0.02
+Bank of America,AE,4,0.02
+Bank of America,AP,4,0.02
+Bank of America,VI,3,0.01
+Bank of America,AA,2,0.01
+Bank of America,GU,2,0.01
+Chase,CA,4376,17.12
+Chase,TX,2865,11.21
+Chase,FL,2832,11.08
+Chase,NY,2746,10.75
+Chase,IL,1311,5.13
+Chase,NJ,1033,4.04
+Chase,GA,954,3.73
+Chase,AZ,690,2.7
+Chase,PA,683,2.67
+Chase,MI,623,2.44
+Chase,OH,570,2.23
+Chase,NC,516,2.02
+Chase,CO,474,1.85
+Chase,WA,448,1.75
+Chase,VA,425,1.66
+Chase,IN,371,1.45
+Chase,MA,366,1.43
+Chase,MD,349,1.37
+Chase,NV,344,1.35
+Chase,LA,329,1.29
+Chase,CT,296,1.16
+Chase,TN,287,1.12
+Chase,SC,257,1.01
+Chase,WI,222,0.87
+Chase,OR,197,0.77
+Chase,MO,192,0.75
+Chase,KY,166,0.65
+Chase,AL,158,0.62
+Chase,MN,155,0.61
+Chase,OK,147,0.58
+Chase,AR,131,0.51
+Chase,UT,115,0.45
+Chase,MS,108,0.42
+Chase,DC,90,0.35
+Chase,KS,76,0.3
+Chase,ID,66,0.26
+Chase,IA,57,0.22
+Chase,DE,54,0.21
+Chase,WV,54,0.21
+Chase,NE,51,0.2
+Chase,HI,48,0.19
+Chase,NH,48,0.19
+Chase,RI,47,0.18
+Chase,NM,46,0.18
+Chase,PR,34,0.13
+Chase,ME,29,0.11
+Chase,SD,20,0.08
+Chase,MT,19,0.07
+Chase,ND,18,0.07
+Chase,VT,16,0.06
+Chase,WY,14,0.05
+Chase,AE,8,0.03
+Chase,AP,7,0.03
+Chase,AK,5,0.02
+Chase,AA,3,0.01
+Chase,GU,3,0.01
+Chase,VI,3,0.01
+Chase,MP,2,0.01
+Citibank,CA,3965,17.7
+Citibank,FL,2571,11.47
+Citibank,NY,2325,10.38
+Citibank,TX,2117,9.45
+Citibank,IL,958,4.28
+Citibank,NJ,946,4.22
+Citibank,GA,795,3.55
+Citibank,PA,698,3.12
+Citibank,NC,626,2.79
+Citibank,AZ,512,2.29
+Citibank,VA,504,2.25
+Citibank,MD,487,2.17
+Citibank,MI,475,2.12
+Citibank,OH,433,1.93
+Citibank,MA,418,1.87
+Citibank,WA,360,1.61
+Citibank,CT,297,1.33
+Citibank,SC,284,1.27
+Citibank,TN,278,1.24
+Citibank,NV,276,1.23
+Citibank,CO,248,1.11
+Citibank,IN,216,0.96
+Citibank,MO,198,0.88
+Citibank,WI,190,0.85
+Citibank,LA,182,0.81
+Citibank,MN,177,0.79
+Citibank,OR,163,0.73
+Citibank,AL,150,0.67
+Citibank,KY,137,0.61
+Citibank,UT,128,0.57
+Citibank,DC,113,0.5
+Citibank,MS,106,0.47
+Citibank,OK,95,0.42
+Citibank,KS,87,0.39
+Citibank,AR,85,0.38
+Citibank,DE,77,0.34
+Citibank,HI,76,0.34
+Citibank,PR,76,0.34
+Citibank,NH,65,0.29
+Citibank,RI,60,0.27
+Citibank,NM,55,0.25
+Citibank,ID,53,0.24
+Citibank,NE,52,0.23
+Citibank,IA,50,0.22
+Citibank,WV,49,0.22
+Citibank,ME,42,0.19
+Citibank,MT,37,0.17
+Citibank,VT,24,0.11
+Citibank,SD,19,0.08
+Citibank,ND,18,0.08
+Citibank,AK,15,0.07
+Citibank,WY,14,0.06
+Citibank,AE,9,0.04
+Citibank,VI,7,0.03
+Citibank,AP,5,0.02
+Citibank,AA,2,0.01
+Citibank,GU,2,0.01
+PNC,FL,401,10.87
+PNC,PA,390,10.57
+PNC,TX,389,10.54
+PNC,NJ,245,6.64
+PNC,OH,218,5.91
+PNC,IL,217,5.88
+PNC,CA,209,5.66
+PNC,GA,177,4.8
+PNC,MD,177,4.8
+PNC,MI,152,4.12
+PNC,NC,144,3.9
+PNC,AL,93,2.52
+PNC,IN,88,2.38
+PNC,AZ,84,2.28
+PNC,VA,83,2.25
+PNC,CO,78,2.11
+PNC,NY,73,1.98
+PNC,KY,52,1.41
+PNC,SC,48,1.3
+PNC,MO,46,1.25
+PNC,DE,37,1.0
+PNC,DC,34,0.92
+PNC,TN,28,0.76
+PNC,MA,24,0.65
+PNC,WI,23,0.62
+PNC,LA,20,0.54
+PNC,NV,20,0.54
+PNC,MS,18,0.49
+PNC,WA,15,0.41
+PNC,WV,14,0.38
+PNC,OR,12,0.33
+PNC,AR,10,0.27
+PNC,NM,10,0.27
+PNC,CT,9,0.24
+PNC,KS,6,0.16
+PNC,OK,6,0.16
+PNC,UT,6,0.16
+PNC,MN,4,0.11
+PNC,MT,4,0.11
+PNC,NH,4,0.11
+PNC,HI,3,0.08
+PNC,IA,3,0.08
+PNC,ID,3,0.08
+PNC,RI,3,0.08
+PNC,WY,3,0.08
+PNC,VT,2,0.05
+PNC,ND,1,0.03
+PNC,NE,1,0.03
+PNC,PR,1,0.03
+PNC,SD,1,0.03
+PNC,VI,1,0.03
+Wells Fargo,CA,4218,18.91
+Wells Fargo,FL,2824,12.66
+Wells Fargo,TX,2546,11.41
+Wells Fargo,GA,1432,6.42
+Wells Fargo,NY,959,4.3
+Wells Fargo,NC,867,3.89
+Wells Fargo,NJ,851,3.81
+Wells Fargo,AZ,772,3.46
+Wells Fargo,PA,703,3.15
+Wells Fargo,VA,524,2.35
+Wells Fargo,SC,478,2.14
+Wells Fargo,MD,477,2.14
+Wells Fargo,NV,451,2.02
+Wells Fargo,IL,424,1.9
+Wells Fargo,MN,394,1.77
+Wells Fargo,CO,388,1.74
+Wells Fargo,WA,339,1.52
+Wells Fargo,AL,333,1.49
+Wells Fargo,TN,256,1.15
+Wells Fargo,OR,239,1.07
+Wells Fargo,OH,235,1.05
+Wells Fargo,MI,213,0.95
+Wells Fargo,CT,208,0.93
+Wells Fargo,MA,202,0.91
+Wells Fargo,UT,153,0.69
+Wells Fargo,WY,148,0.66
+Wells Fargo,LA,134,0.6
+Wells Fargo,NM,117,0.52
+Wells Fargo,WI,112,0.5
+Wells Fargo,IN,109,0.49
+Wells Fargo,MO,106,0.48
+Wells Fargo,MS,97,0.43
+Wells Fargo,NE,93,0.42
+Wells Fargo,IA,91,0.41
+Wells Fargo,OK,90,0.4
+Wells Fargo,DE,74,0.33
+Wells Fargo,AR,73,0.33
+Wells Fargo,KY,70,0.31
+Wells Fargo,ID,69,0.31
+Wells Fargo,DC,68,0.3
+Wells Fargo,MT,56,0.25
+Wells Fargo,KS,50,0.22
+Wells Fargo,HI,37,0.17
+Wells Fargo,SD,37,0.17
+Wells Fargo,RI,34,0.15
+Wells Fargo,AK,33,0.15
+Wells Fargo,NH,26,0.12
+Wells Fargo,WV,25,0.11
+Wells Fargo,ND,20,0.09
+Wells Fargo,PR,17,0.08
+Wells Fargo,ME,15,0.07
+Wells Fargo,VT,10,0.04
+Wells Fargo,VI,5,0.02
+Wells Fargo,AE,3,0.01
+Wells Fargo,AA,2,0.01

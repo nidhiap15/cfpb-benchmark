@@ -1,0 +1,56 @@
+bank,product,complaint_count,pct_of_bank_total
+Bank of America,Checking or savings account,8253,35.8
+Bank of America,Credit card,5509,23.9
+Bank of America,Credit reporting or other personal consumer reports,4555,19.8
+Bank of America,Debt collection,2117,9.2
+Bank of America,"Money transfer, virtual currency, or money service",1425,6.2
+Bank of America,Mortgage,575,2.5
+Bank of America,Prepaid card,250,1.1
+Bank of America,Vehicle loan or lease,238,1.0
+Bank of America,"Payday loan, title loan, personal loan, or advance loan",55,0.2
+Bank of America,Debt or credit management,41,0.2
+Bank of America,Student loan,3,0.0
+Chase,Checking or savings account,9187,35.6
+Chase,Credit card,6623,25.6
+Chase,Credit reporting or other personal consumer reports,4508,17.4
+Chase,Debt collection,2567,9.9
+Chase,"Money transfer, virtual currency, or money service",1689,6.5
+Chase,Mortgage,690,2.7
+Chase,Vehicle loan or lease,463,1.8
+Chase,"Payday loan, title loan, personal loan, or advance loan",44,0.2
+Chase,Debt or credit management,40,0.2
+Chase,Prepaid card,21,0.1
+Chase,Student loan,2,0.0
+Citibank,Credit card,10879,48.1
+Citibank,Credit reporting or other personal consumer reports,4683,20.7
+Citibank,Checking or savings account,3511,15.5
+Citibank,Debt collection,2963,13.1
+Citibank,"Money transfer, virtual currency, or money service",379,1.7
+Citibank,"Payday loan, title loan, personal loan, or advance loan",80,0.4
+Citibank,Mortgage,48,0.2
+Citibank,Prepaid card,31,0.1
+Citibank,Debt or credit management,26,0.1
+Citibank,Vehicle loan or lease,10,0.0
+Citibank,Student loan,4,0.0
+PNC,Checking or savings account,2050,55.0
+PNC,Credit reporting or other personal consumer reports,428,11.5
+PNC,Mortgage,377,10.1
+PNC,Credit card,253,6.8
+PNC,"Money transfer, virtual currency, or money service",237,6.4
+PNC,Debt collection,196,5.3
+PNC,Vehicle loan or lease,121,3.2
+PNC,"Payday loan, title loan, personal loan, or advance loan",39,1.0
+PNC,Student loan,11,0.3
+PNC,Prepaid card,9,0.2
+PNC,Debt or credit management,4,0.1
+Wells Fargo,Checking or savings account,9442,42.1
+Wells Fargo,Credit reporting or other personal consumer reports,3574,15.9
+Wells Fargo,Credit card,3513,15.6
+Wells Fargo,Debt collection,2380,10.6
+Wells Fargo,"Money transfer, virtual currency, or money service",1551,6.9
+Wells Fargo,Mortgage,1205,5.4
+Wells Fargo,Vehicle loan or lease,614,2.7
+Wells Fargo,"Payday loan, title loan, personal loan, or advance loan",127,0.6
+Wells Fargo,Debt or credit management,24,0.1
+Wells Fargo,Prepaid card,10,0.0
+Wells Fargo,Student loan,9,0.0
